@@ -8,7 +8,7 @@ A local Flask + HTML/CSS/JavaScript frontend connected to a Python inventory eng
 
 ## Run in VS Code
 1. Extract the ZIP folder.
-2. Open `inventory_dashboard` in VS Code.
+2. Open `E015-ECE-063` in VS Code.
 3. Open Terminal → New Terminal.
 4. Create and activate a virtual environment (recommended):
    - Windows PowerShell: `python -m venv .venv` then `.venv\\Scripts\\Activate.ps1`
@@ -33,3 +33,20 @@ A local Flask + HTML/CSS/JavaScript frontend connected to a Python inventory eng
 - State changes are held in memory while the Flask process is running. Restarting the server restores the original sample CSV data. Generated reports are written to `output/`.
 - `Run sample workflow` executes the supplied commands.txt sequence in order and recreates the reports.
 - This is a local educational prototype, not a production multi-user inventory service. Authentication, database persistence and concurrent transaction locking are not included.
+
+## Submission materials
+
+- [Design document (PDF)](docs/Design_Document.pdf)
+- [Decision log](docs/DECISION_LOG.md)
+- [Five-minute captioned StockFlow demo (MP4)](docs/StockFlow_Demo.mp4) — open the file and select **View raw** or **Download raw file** if GitHub shows a file preview.
+
+## Run the test suite
+
+From the repository root, activate the virtual environment and run:
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+```
+
+The tests use temporary report storage and the supplied CSV fixtures.
